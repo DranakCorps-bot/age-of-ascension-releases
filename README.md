@@ -12,7 +12,7 @@ One character saves locally per Windows user. Starting a new character replaces 
 
 ## Your first build
 
-Move with WASD and aim with the mouse. Hold left click for Sunblade and right click for Grav Hammer. Walk over loot to unlock class paths. Press **K** to learn connected skills, then **I** to equip them on any class of gear. Keys **1–7** use your armor abilities. Press **F** to choose a faction, **C** to edit appearance in solo play, or **Esc** for the menu.
+Move with WASD and aim with the mouse. Hold left click for Sunblade and right click for Grav Hammer. Each level gives two research points. Find equipment or forge a piece for two essence under **I** to unlock its class branch. Each new piece grants two extra points. Press **K** to learn connected skills, then **I** to equip them on any class of gear. Keys **1–7** use your armor abilities. Your ancestry sets your faction at creation. Press **F** to view alliances, **C** to edit appearance in solo play, or **Esc** for the menu.
 
 ## Co-op
 
