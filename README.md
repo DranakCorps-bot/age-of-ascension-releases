@@ -32,7 +32,13 @@ Look for camps of 5–9 enemies and roaming groups of 3–4 on the paths between
 
 Press **K** to open the expanded 256-node Skill Web. Pick an attribute in the side panel to find upgrades. Research improves your character immediately, without using a socket. The 12 attributes cover life, mana, both regeneration rates, armor, damage, healing, barriers, haste, movement speed, companion damage and mana cost.
 
-**J** previews 15 Ascensions. At level 10, research eight class nodes in each of two branches or sixteen in one. Choose **Warrior + Cleric** for Paladin. Your starting oath is free. Spend 1, 2 and 3 research points along either branch to earn a signature. A Paladin can choose a barrier on each personal kill or a party heal every fourth cast. Only one signature can be active. Resetting the main web preserves your chosen Ascension. Changing Ascension refunds its points and checks the new requirements.
+Press **J** to preview all 15 Ascensions and see how close you are to each one. Ascension opens at **level 30**. For a hybrid, research 20 nodes in each of its two classes. For a single-class Ascension, research 40 in that class.
+
+Each Ascension gives you a free oath with a stat bonus and an automatic combat ability. The diamonds beside your class name track casts toward the next activation. Spend research points on **24 technologies across four paths**. You can train both class paths, choose one signature, improve your oath ability twice and strengthen skill fusions. Select a distant technology to see the cost of the whole route. Changing Ascension refunds the points you spent on it and checks the new requirements. Resetting the main Skill Web preserves your chosen Ascension.
+
+**Paladin** requires 20 Warrior and 20 Cleric nodes. You gain 5% armor and release **Solar Pulse** every third cast for 44 base damage around you. **Healing Light** makes the pulse restore 10 life to you and nearby allies. **Dawn Aegis** adds an 18-point shield for four seconds.
+
+**Returning from Build 5** — Your old Ascension resets and you get its research points back once. Your level, equipment and base research carry over. Press **J** to choose again when you meet the new requirements.
 
 A level now takes 200 XP at level 1, then 20 more per level up to 1,000 XP. Ordinary enemies award 10 XP, elites 25, promoted and miniboss enemies 65, and the Forge Titan 100. Your current level and progress toward the next one carry over. Each level still grants two research points.
 
